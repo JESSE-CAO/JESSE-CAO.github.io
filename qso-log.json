@@ -1,0 +1,4 @@
+{
+  "_comment": "格式说明：logs 是通联记录数组。每条记录可填写 date（日期时间，建议 UTC）、callsign（对方呼号）、frequency（频率）、mode（模式）、report（信号报告）、grid（网格坐标）、notes（备注）。",
+  "logs": []
+}

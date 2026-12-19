@@ -17,6 +17,7 @@
     <a class="nav-brand" href="#top" aria-label="返回顶部"><span class="brand-mark">B1</span><span>BD1FUF</span></a>
     <div class="nav-links">
       <a href="#station">台站信息</a>
+      <a href="#log">通联日志</a>
       <a href="#qsl">QSL 卡片</a>
       <a href="#connect">联系</a>
     </div>
@@ -62,14 +63,13 @@
       </div>
     </section>
 
-    <section class="section-card">
-      <div class="section-heading"><div><p class="section-kicker">02 / LOG</p><h2>空中日志</h2></div></div>
-      <div class="log-list">
-        <article class="log-entry">
-          <time>不断记录中</time>
-          <div><strong>期待下一次通联</strong><p>感谢每一位出现在空中的朋友。</p></div>
-          <span class="log-state">73</span>
-        </article>
+    <section id="log" class="section-card">
+      <div class="section-heading">
+        <div><p class="section-kicker">02 / QSO LOG</p><h2>通联日志</h2></div>
+        <span id="qso-count" class="count">读取中</span>
+      </div>
+      <div id="qso-log-list" class="log-list" aria-live="polite">
+        <p class="log-message">正在读取通联日志…</p>
       </div>
     </section>
 
