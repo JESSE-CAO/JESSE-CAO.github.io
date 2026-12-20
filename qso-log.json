@@ -1,4 +1,59 @@
 {
   "_comment": "通联记录放在 logs 数组中。每条记录可填写 date（日期时间，建议 UTC）、callsign（对方呼号）、frequency（频率）、mode（模式）、report（信号报告）、grid（网格坐标）和 notes（备注）。",
-  "logs": []
+  "logs": [
+    {
+      "date": "2026-12-09 14:17 UTC",
+      "callsign": "BA4VDC",
+      "frequency": "439.250 MHz",
+      "mode": "FM",
+      "report": "59/59",
+      "grid": "ON80fg",
+      "notes": ""
+    },
+    {
+      "date": "2026-12-11 14:24 UTC",
+      "callsign": "BD1CYD",
+      "frequency": "439.250 MHz",
+      "mode": "FM",
+      "report": "59/46",
+      "grid": "ON80ea",
+      "notes": ""
+    },
+    {
+      "date": "2026-12-19 09:37 UTC",
+      "callsign": "BD1DSC",
+      "frequency": "438.450 MHz",
+      "mode": "FM",
+      "report": "59/59",
+      "grid": "ON80fg",
+      "notes": ""
+    },
+    {
+      "date": "2026-12-19 11:12 UTC",
+      "callsign": "BD1DSC",
+      "frequency": "438.450 MHz",
+      "mode": "FM",
+      "report": "59/59",
+      "grid": "ON80fg",
+      "notes": ""
+    },
+    {
+      "date": "2026-12-19 11：20 UTC",
+      "callsign": "BH1KZQ",
+      "frequency": "439.250 MHz",
+      "mode": "FM",
+      "report": "59/49",
+      "grid": "ON80cf",
+      "notes": ""
+    },
+    {
+      "date": "2026-12-19 11:24 UTC",
+      "callsign": "BD1EIP",
+      "frequency": "439.250 MHz",
+      "mode": "FM",
+      "report": "59/49",
+      "grid": "ON80",
+      "notes": ""
+    }
+  ]
 }
